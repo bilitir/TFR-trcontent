@@ -1,0 +1,48 @@
+﻿ideas = {
+	country = {
+		TUR_black_money_economy_idea = {
+			picture = TUR_black_money_economy
+			allowed = { original_tag = TUR }
+			
+			modifier = {
+				construction_speed = -0.20
+				research_speed = -0.10
+				production_factory_max_efficiency_factor = -0.10
+				production_factory_efficiency_gain_factor = -0.15
+				military_factory_output = -0.10
+				income_growth_factor = -0.10
+				poverty_development_monthly = -0.01
+			}
+		}
+
+		TUR_corrupt_state_idea = {
+			picture = TUR_corrupt_state
+			allowed = { original_tag = TUR }
+			
+			modifier = {
+				political_power_gain = -0.30
+				consumer_goods_factor = 0.15
+				stability_factor = -0.05
+				business_value_factor = -0.15
+				personal_expense_factor = 0.15
+				foreign_minister_cost_factor = 0.35
+				economic_minister_cost_factor = 0.40
+				interior_minister_cost_factor = 0.35
+				intelligence_minister_cost_factor = 0.40
+				high_command_cost_factor = 1.0
+			}
+		}
+
+		TUR_dysfunctional_parliament_idea = {
+			picture = TUR_dysfunctional_parliament
+			allowed = { original_tag = TUR }
+			
+			modifier = {
+				stability_factor = -0.10
+				political_power_gain = -0.10
+				drift_defence_factor = -0.15
+				society_development_monthly = -0.01
+			}
+		}
+	}
+}

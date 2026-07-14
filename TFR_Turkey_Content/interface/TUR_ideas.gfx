@@ -1,0 +1,17 @@
+﻿spriteTypes = {	
+
+	spriteType = {
+		name = "GFX_idea_TUR_dysfunctional_parliament"
+		texturefile = "gfx/interface/ideas/TUR/TUR_dysfunctional_parliament.png"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_TUR_black_money_economy"
+		texturefile = "gfx/interface/ideas/TUR/TUR_black_money_economy.png"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_TUR_corrupt_state"
+		texturefile = "gfx/interface/ideas/TUR/TUR_corrupt_state.png"
+	}
+}
